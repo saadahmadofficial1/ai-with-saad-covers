@@ -1,6 +1,26 @@
 # AI With Saad: covers
 
-The covers of my videos on [YouTube](https://www.youtube.com/@AI.with.Saad1) and [Instagram](https://www.instagram.com/ai.with.saad). They share one look: a light background and a few big words you can read on a phone. Tap a cover to watch the video.
+The covers of my videos on [YouTube](https://www.youtube.com/@AI.with.Saad1) and [Instagram](https://www.instagram.com/ai.with.saad). They share one look: a light background and a few big words you can read on a phone. Tap a cover to open the post.
+
+## Late December 2026
+
+These are 3D pictures, made in code by my AI agents.
+
+<p>
+<a href="https://www.instagram.com/reel/DhkO3qaJQf6/"><img src="covers/dec-2026-hackers-vs-paper-cover.jpg" width="24%" alt="AI hackers vs paper: a cursor in front of a tall sheet of printer paper"></a>
+<a href="https://www.instagram.com/reel/DhfdB1zBp7T/"><img src="covers/dec-2026-board-game-cover.jpg" width="24%" alt="Your notice: 12 months or 3? A toy car in front of a board game square marked Rent"></a>
+<a href="https://www.instagram.com/reel/DhcjqD5BSFt/"><img src="covers/dec-2026-ai-spending-cover.jpg" width="24%" alt="AI spending pops up: four gold towers and 202 billion dollars"></a>
+<a href="https://www.instagram.com/reel/DhiWZ1us_Oy/"><img src="covers/dec-2026-it-said-success-cover.jpg" width="24%" alt="It said success. It wasn't: a stamp above an empty box"></a>
+</p>
+
+Swipe posts, each with one thing to try:
+
+<p>
+<a href="https://www.instagram.com/p/DhkR9d2mehC/"><img src="covers/dec-2026-three-switches-s1.jpg" width="24%" alt="Three switches worth a look: ChatGPT, Gemini and Claude"></a>
+<a href="https://www.instagram.com/p/DhhtLzEDYlE/"><img src="covers/dec-2026-mama-its-me-s1.jpg" width="24%" alt="Mama, it's me: a tin can phone in a false nose and moustache"></a>
+<a href="https://www.instagram.com/p/DhfIZJnjkTq/"><img src="covers/dec-2026-still-paying-s1.jpg" width="24%" alt="Still paying for this horse? A coin-operated horse marked Feed me every month"></a>
+<a href="https://www.instagram.com/p/DhdTn7difzY/"><img src="covers/dec-2026-read-the-bottom-line-s1.jpg" width="24%" alt="Read the bottom line: an eye chart that says I agree"></a>
+</p>
 
 ## AI tools
 
